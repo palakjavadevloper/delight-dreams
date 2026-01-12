@@ -1,0 +1,63 @@
+.collection-container {
+  padding: 60px 80px;
+  background: #fafafa;
+}
+
+.collection-title {
+  font-size: 36px;
+  color: #0066aa;
+  margin-bottom: 40px;
+}
+
+.collection-boxes {
+  display: flex;
+  gap: 30px;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  border: 2px solid #c98a00;
+  flex: 1;
+}
+
+.box-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 2px solid #c98a00;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.box-header svg {
+  font-size: 32px;
+}
+
+.box-header h3 {
+  font-size: 24px;
+}
+
+.box p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.welcome-title {
+  margin-top: 60px;
+  font-size: 36px;
+  color: #0066aa;
+}
+
+.welcome-text {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.7;
+}

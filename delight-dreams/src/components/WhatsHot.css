@@ -1,0 +1,59 @@
+.whats-hot {
+  padding: 60px 40px;
+  background: #f7f3f1;
+}
+
+.whats-hot h2 {
+  color: #0b5fa5;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.hot-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.hot-card {
+  position: relative;
+  width: 32%;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.hot-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.hot-overlay {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: white;
+}
+
+.hot-overlay h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.hot-overlay button {
+  background: transparent;
+  border: 2px solid #00aaff;
+  color: white;
+  padding: 6px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.hot-overlay span {
+  display: block;
+  font-size: 14px;
+}

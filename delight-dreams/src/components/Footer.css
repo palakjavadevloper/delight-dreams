@@ -1,0 +1,88 @@
+.footer {
+  background: radial-gradient(circle at top, #2b2523 0%, #000 70%);
+  color: #e5e5e5;
+  padding: 50px 80px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: start;
+  column-gap: 60px;
+}
+
+/* ALL TITLES SAME LINE */
+.title {
+  background: #c49102;
+  color: #fff;
+  padding: 6px 22px;
+  border-radius: 22px;
+  font-weight: bold;
+  font-size: 15px;
+  display: inline-block;
+  margin-bottom: 22px;
+}
+
+/* LEFT */
+.footer-col.left p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-col.left span {
+  color: #1ea7ff;
+  font-weight: bold;
+}
+
+/* CENTER — 🔥 MAIN FIX */
+.footer-col.center {
+  text-align: center;
+}
+
+.footer-col.center p {
+  max-width: 360px;   /* 👈 EXACT LOOK */
+  margin: 0 auto 16px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* ICONS EXACT POSITION */
+.social {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+}
+
+.fb { background: #3b5998; }
+.tw { background: #1da1f2; }
+.g  { background: #db4437; }
+.yt { background: #ff0000; }
+.ig { background: #0a66c2; }
+
+/* RIGHT */
+.footer-col.right p {
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  margin-top: 40px;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
